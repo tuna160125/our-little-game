@@ -49,3 +49,13 @@ build.mjs               Static export
 Run `node --test tests/game.test.js`. The optional browser walkthrough requires Playwright available to Node. Run `node tests/browser-smoke.mjs`. Set `DAY_EDGE` to use an installed Chromium-based browser or leave it unset to use Playwright's Chromium. Set `DAY_SHOTS` to an existing directory to capture screenshots.
 
 The character sprites follow the brief's written physical descriptions. Facial likeness is unverified because no character photos were supplied. Sama's chain and bare-branched Poison Tree pendant use the supplied necklace photo as a reference. The original photo stays outside the game package.
+
+## شابتر ٢ — المشوار ده ليكي
+
+بعد فك الضغط افتحي chapter2.html للبدء مباشرة، أو index.html لقائمة اللعبة الأصلية والدخول للشابتر التاني. النسخة المجمّعة تشتغل من الملفات مباشرة ومن غير إنترنت. التقدم بيتحفظ لو المتصفح بيسمح بالتخزين المحلي للملف.
+
+- كمبيوتر: المشي تلقائي، وE للتفاعل أو إكمال الحوار. Tab وEnter للأزرار، أو الأرقام 1–3 للاختيارات.
+- موبايل: اختاري زر التفاعل أو الرد باللمس. المشي والانتقال بين الأماكن تلقائي.
+- زر الصوت في الأعلى، والشنطة فيها الحاجات اللي سما جمعتها.
+- للتعديل، ملفات الشابتر في chapter2/، والأصول المشتركة في assets/. أمر node build.mjs بيجهز ملفات النشر والنسخة الأوفلاين في dist/.
+

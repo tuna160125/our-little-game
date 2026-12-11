@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#211929">
+ <title>أنس وسما — المشوار ده ليكي</title>
+ <link rel="stylesheet" href="./style.css">
+ <link rel="stylesheet" href="./chapter2/outing.css">
+ <script defer src="./chapter2-offline.js"></script>
+</head>
+<body class="outing">
+ <main class="game">
+  <header>
+   <nav class="outing-tools" aria-label="الشابترات">
+    <a class="chapter-link" href="./index.html">شابتر ١</a>
+    <a class="chapter-link" href="./chapter2.html" aria-current="page">شابتر ٢</a>
+   </nav>
+   <div class="outing-tools">
+    <button id="outing-bag" type="button" hidden>الشنطة</button>
+    <button id="outing-sound" type="button"></button>
+   </div>
+  </header>
+  <div class="stage">
+   <canvas id="outing-world" width="480" height="270" role="img" aria-label="عالم أنس وسما"></canvas>
+   <div id="outing-title">
+    <h1>أنس وسما</h1>
+    <p>شابتر ٢ — المشوار ده ليكي</p>
+   </div>
+  </div>
+  <section id="outing-panel" aria-label="الحوار والتفاعلات"></section>
+ </main>
+ <dialog id="outing-dialog" aria-labelledby="outing-dialog-title">
+  <div class="outing-dialog-header">
+   <h2 id="outing-dialog-title"></h2>
+   <button type="button" id="outing-close" aria-label="اقفلي">×</button>
+  </div>
+  <div id="outing-dialog-body"></div>
+ </dialog>
+</body>
+</html>
